@@ -1,0 +1,145 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "school": "Apelskolan (Ullared)",
+        "color": "#FF9999"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.72,
+          57.14
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "school": "Fageredsskolan",
+        "color": "#FFCC99"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.75,
+          57.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "school": "Skrea skola",
+        "color": "#99FF99"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.57,
+          56.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "school": "Vinbergsskolan",
+        "color": "#FFFF99"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48,
+          56.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "school": "Hjortsbergsskolan",
+        "color": "#CC99FF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.52,
+          56.93
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "school": "L\u00e5ng\u00e5sskolan",
+        "color": "#FFB366"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.45,
+          56.87
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "school": "T\u00e5ngaskolan",
+        "color": "#99CCFF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49,
+          56.91
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "school": "Hertingsskolan",
+        "color": "#FF99CC"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51,
+          56.895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "school": "\u00c5rstadskolan",
+        "color": "#99FFB3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.6,
+          56.85
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "school": "Sl\u00f6ingeskolan",
+        "color": "#FFE6CC"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.65,
+          56.82
+        ]
+      }
+    }
+  ]
+}
